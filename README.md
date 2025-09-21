@@ -16,7 +16,12 @@ Ce projet est une **ressource pédagogique** qui sert d'exemple **d'analyse de d
 
 ### Objectifs
 
-- .
+- Établir un cahier d'analyse avec **Jupyter Notebook**
+- Manipuler les structures de données _Series_ et _DataFrame_ avec **Pandas**
+- Dessiner des graphiques de données avec **Seaborn**
+- Lire et comprendre une visualisation statistique de données
+- Identifier, quantifier et qualifier des séries de données
+- Mesurer la pertinence de variables à exploiter pour l'établissement d'un modèle de classification en ML.
 
 
 ### Prérequis
@@ -100,5 +105,6 @@ Clônez ce _repository_ dans un répertoire local sur votre machine.
 
 ### Références
 
-- .
+- [Pandas : Documentation](https://pandas.pydata.org/docs/)
+- [Seaborn : Tutorial](https://seaborn.pydata.org/tutorial.html)
 
