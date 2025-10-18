@@ -2,7 +2,7 @@
 
 Version | Objectif | Domaine | Cadre | Démo
 ------- | -------- | ------- | ----- | ----
-1.1 | Andragogie | Data Analyse | Laboratoire | -
+1.1 | Andragogie | Data Analysis | Laboratoire | -
 
 Reupload et correction du support 'Python & EDA' daté de septembre 2022.
 
@@ -13,12 +13,14 @@ Reupload et correction du support 'Python & EDA' daté de septembre 2022.
 
 Ce projet est une **ressource pédagogique** qui sert d'exemple **d'analyse de données avec Python**.
 
+L'analyse se trouve dans le fichier [eda_weather.ipynb](eda_weather.ipynb).
+
 
 ### Objectifs
 
 - Établir un cahier d'analyse avec **Jupyter Notebook**
 - Manipuler les structures de données _Series_ et _DataFrame_ avec **Pandas**
-- Dessiner des graphiques de données avec **Seaborn**
+- Dessiner des graphiques de données avec **Matplotlib** / **Seaborn**
 - Lire et comprendre une visualisation statistique de données
 - Identifier, quantifier et qualifier des séries de données
 - Mesurer la pertinence de variables à exploiter pour l'établissement d'un modèle de classification en ML.
